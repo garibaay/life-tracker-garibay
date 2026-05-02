@@ -1,0 +1,10 @@
+{
+	"id": "life-tracker",
+	"name": "Life Tracker",
+	"version": "4.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Life Tracker v4: sidebar Journalit-style, dashboard con widgets, tema oscuro elegante.",
+	"author": "Claude",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}
